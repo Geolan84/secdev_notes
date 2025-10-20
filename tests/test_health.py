@@ -1,10 +1,12 @@
-from fastapi.testclient import TestClient
+import pytest
+from httpx import AsyncClient
 
 
-def test_health_ok(client: TestClient):
+@pytest.mark.asyncio
+async def test_health_ok(client: AsyncClient):
     """
     Проверка эндпойнта доступности сервиса.
     """
-    r = client.get("/status/check_availability")
+    r = await client.get("/status/check_availability")
     assert r.status_code == 200
     assert r.json() == {"available": True}

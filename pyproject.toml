@@ -3,14 +3,17 @@ name = "secdev-notes"
 version = "0.1.0"
 description = "Backend for the new RooNotes application"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.13"
 dependencies = [
     "aiosqlite>=0.21.0",
     "fastapi>=0.119.0",
     "greenlet>=3.2.4",
-    "passlib>=1.7.4",
+    "passlib==1.7.4",
+    "bcrypt==3.2.0",
     "pydantic>=2.12.0",
+    "pydantic-settings>=2.4.1",
     "python-jose>=3.5.0",
+    "python-multipart>=0.0.9",
     "sqlalchemy>=2.0.44",
     "uvicorn>=0.38.0",
 ]
@@ -22,5 +25,6 @@ dev = [
     "isort>=7.0.0",
     "pre-commit>=4.3.0",
     "pytest>=8.4.2",
+    "pytest-asyncio>=0.24.0",
     "ruff>=0.14.0",
 ]

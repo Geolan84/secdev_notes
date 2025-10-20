@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from sqlalchemy import String, func
+from sqlalchemy import ForeignKey, String, func
 from sqlalchemy.orm import Mapped, mapped_column
 
 from database import Base
@@ -21,3 +21,4 @@ class Note(Base):
     note_id: Mapped[int] = mapped_column(primary_key=True)
     body: Mapped[str] = mapped_column(String(1000))
     created_at: Mapped[datetime] = mapped_column(server_default=func.now())
+    owner_id: Mapped[int] = mapped_column(ForeignKey("user.user_id"))

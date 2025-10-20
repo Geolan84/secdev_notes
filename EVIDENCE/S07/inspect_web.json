@@ -1,0 +1,261 @@
+[
+    {
+        "Id": "de00ef04d3197569746f4588e3a46684b02ba4b303ce3a1548bc89f16aa2e914",
+        "Created": "2025-10-20T17:55:11.724735132Z",
+        "Path": "uv",
+        "Args": [
+            "run",
+            "uvicorn",
+            "src.main:app",
+            "--port",
+            "8000",
+            "--host",
+            "0.0.0.0"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 966,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2025-10-20T17:55:11.852569423Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:e5129ce1c1fefd0c603e9d427d2d74217ae260f11c5b2220fe31408f325c9536",
+        "ResolvConfPath": "/var/lib/docker/containers/de00ef04d3197569746f4588e3a46684b02ba4b303ce3a1548bc89f16aa2e914/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/de00ef04d3197569746f4588e3a46684b02ba4b303ce3a1548bc89f16aa2e914/hostname",
+        "HostsPath": "/var/lib/docker/containers/de00ef04d3197569746f4588e3a46684b02ba4b303ce3a1548bc89f16aa2e914/hosts",
+        "LogPath": "/var/lib/docker/containers/de00ef04d3197569746f4588e3a46684b02ba4b303ce3a1548bc89f16aa2e914/de00ef04d3197569746f4588e3a46684b02ba4b303ce3a1548bc89f16aa2e914-json.log",
+        "Name": "/secdev_notes-backend-1",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "secdev_notes_default",
+            "PortBindings": {
+                "8000/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "8000"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "on-failure",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": null,
+            "Name": "overlayfs"
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "de00ef04d319",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "DB_NAME=secdev_notes",
+                "SECRET_KEY=a_very_secret_key",
+                "JWT_SECRET_KEY=",
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "PYTHON_VERSION=3.14.0",
+                "PYTHON_SHA256=2299dae542d395ce3883aca00d3c910307cd68e0b2f7336098c8e7b7eee9f3e9"
+            ],
+            "Cmd": [
+                "uv",
+                "run",
+                "uvicorn",
+                "src.main:app",
+                "--port",
+                "8000",
+                "--host",
+                "0.0.0.0"
+            ],
+            "Image": "secdev_notes-backend",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "1568b062f8577d5ff76ba0de59e564e307659cafdedc7ec5241289ee897ffbd3",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:e5129ce1c1fefd0c603e9d427d2d74217ae260f11c5b2220fe31408f325c9536",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "secdev_notes",
+                "com.docker.compose.project.config_files": "/Users/alexanderanisin/Developer/security/secdev_notes/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/Users/alexanderanisin/Developer/security/secdev_notes",
+                "com.docker.compose.service": "backend",
+                "com.docker.compose.version": "2.39.2"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "ee809535f19474efc2fe11797578521fcba65793bbbb1736023f830d3032dc50",
+            "SandboxKey": "/var/run/docker/netns/ee809535f194",
+            "Ports": {
+                "8000/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "8000"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "8000"
+                    }
+                ]
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "secdev_notes_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "secdev_notes-backend-1",
+                        "backend"
+                    ],
+                    "MacAddress": "02:64:bf:52:8a:c6",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "8db14be7d9d256b5b62a5577bcdc64f20b453d68042985e010e5a369f27395c5",
+                    "EndpointID": "0223832ecb8bf588c21abac0b98bf5f7d4df1b6b24b7d59ad6575e3d06782593",
+                    "Gateway": "172.19.0.1",
+                    "IPAddress": "172.19.0.2",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "secdev_notes-backend-1",
+                        "backend",
+                        "de00ef04d319"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:d307ce4472004cecf43faddd057a82b1467b5b780b9408112c7515946b584839",
+            "size": 2011,
+            "platform": {
+                "architecture": "arm64",
+                "os": "linux"
+            }
+        }
+    }
+]
